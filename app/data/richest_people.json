@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T20:34:07.259Z",
+  "last_updated": "2026-12-11T21:42:15.348Z",
   "source": "Forbes Real-Time Billionaires (official API)",
   "source_url": "https://www.forbes.com/real-time-billionaires/",
   "stale": false,
@@ -8,7 +8,7 @@
       "id": "elon-musk",
       "rank": 1,
       "name": "Elon Musk",
-      "net_worth": 863730703000,
+      "net_worth": 870966099000,
       "country": "United States",
       "company": "Tesla, SpaceX"
     },
@@ -16,7 +16,7 @@
       "id": "jeff-bezos",
       "rank": 2,
       "name": "Jeff Bezos",
-      "net_worth": 369494695000,
+      "net_worth": 369556550000,
       "country": "United States",
       "company": "Amazon"
     },
@@ -24,7 +24,7 @@
       "id": "larry-page",
       "rank": 3,
       "name": "Larry Page",
-      "net_worth": 225349499000,
+      "net_worth": 225813687000,
       "country": "United States",
       "company": "Google"
     },
@@ -32,7 +32,7 @@
       "id": "mark-zuckerberg",
       "rank": 4,
       "name": "Mark Zuckerberg",
-      "net_worth": 221519153000,
+      "net_worth": 223004641000,
       "country": "United States",
       "company": "Facebook"
     },
@@ -40,7 +40,7 @@
       "id": "sergey-brin",
       "rank": 5,
       "name": "Sergey Brin",
-      "net_worth": 207491184000,
+      "net_worth": 207917532000,
       "country": "United States",
       "company": "Google"
     },
@@ -48,7 +48,7 @@
       "id": "michael-dell",
       "rank": 6,
       "name": "Michael Dell",
-      "net_worth": 195104425000,
+      "net_worth": 193882334000,
       "country": "United States",
       "company": "Dell Technologies"
     },
@@ -56,7 +56,7 @@
       "id": "rob-walton-family",
       "rank": 7,
       "name": "Rob Walton & family",
-      "net_worth": 147451408000,
+      "net_worth": 147374599000,
       "country": "United States",
       "company": "Walmart"
     },
@@ -72,7 +72,7 @@
       "id": "jim-walton-family",
       "rank": 9,
       "name": "Jim Walton & family",
-      "net_worth": 144225408000,
+      "net_worth": 144148778000,
       "country": "United States",
       "company": "Walmart"
     },
@@ -80,7 +80,7 @@
       "id": "steve-ballmer",
       "rank": 10,
       "name": "Steve Ballmer",
-      "net_worth": 141474783000,
+      "net_worth": 141388825000,
       "country": "United States",
       "company": "Microsoft"
     }
