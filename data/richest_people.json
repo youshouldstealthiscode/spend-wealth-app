@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T20:26:53.705Z",
+  "last_updated": "2026-12-21T12:34:28.143Z",
   "source": "Forbes Real-Time Billionaires (official API)",
   "source_url": "https://www.forbes.com/real-time-billionaires/",
   "stale": false,
@@ -48,7 +48,7 @@
       "id": "michael-dell",
       "rank": 6,
       "name": "Michael Dell",
-      "net_worth": 212368908000,
+      "net_worth": 212249453000,
       "country": "United States",
       "company": "Dell Technologies"
     },
@@ -64,7 +64,7 @@
       "id": "amancio-ortega",
       "rank": 8,
       "name": "Amancio Ortega",
-      "net_worth": 145866765000,
+      "net_worth": 146478705000,
       "country": "Spain",
       "company": "Zara"
     },
