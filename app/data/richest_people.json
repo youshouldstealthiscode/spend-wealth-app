@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:14:30.812Z",
+  "last_updated": "2026-12-28T13:53:56.468Z",
   "source": "Forbes Real-Time Billionaires (official API)",
   "source_url": "https://www.forbes.com/real-time-billionaires/",
   "stale": false,
@@ -56,7 +56,7 @@
       "id": "larry-ellison",
       "rank": 7,
       "name": "Larry Ellison",
-      "net_worth": 161001314000,
+      "net_worth": 160974838000,
       "country": "United States",
       "company": "Oracle"
     },
@@ -80,7 +80,7 @@
       "id": "amancio-ortega",
       "rank": 10,
       "name": "Amancio Ortega",
-      "net_worth": 147190221000,
+      "net_worth": 146834049000,
       "country": "Spain",
       "company": "Zara"
     }
