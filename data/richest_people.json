@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T22:34:17.891Z",
+  "last_updated": "2026-12-30T12:32:25.039Z",
   "source": "Forbes Real-Time Billionaires (official API)",
   "source_url": "https://www.forbes.com/real-time-billionaires/",
   "stale": false,
@@ -72,7 +72,7 @@
       "id": "amancio-ortega",
       "rank": 9,
       "name": "Amancio Ortega",
-      "net_worth": 147080491000,
+      "net_worth": 147079932000,
       "country": "Spain",
       "company": "Zara"
     },
