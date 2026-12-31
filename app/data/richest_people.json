@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T22:39:50.880Z",
+  "last_updated": "2026-12-31T12:52:12.830Z",
   "source": "Forbes Real-Time Billionaires (official API)",
   "source_url": "https://www.forbes.com/real-time-billionaires/",
   "stale": false,
@@ -61,16 +61,8 @@
       "company": "Oracle"
     },
     {
-      "id": "amancio-ortega",
-      "rank": 8,
-      "name": "Amancio Ortega",
-      "net_worth": 146718194000,
-      "country": "Spain",
-      "company": "Zara"
-    },
-    {
       "id": "steve-ballmer",
-      "rank": 9,
+      "rank": 8,
       "name": "Steve Ballmer",
       "net_worth": 146589291000,
       "country": "United States",
@@ -78,11 +70,19 @@
     },
     {
       "id": "rob-walton-family",
-      "rank": 10,
+      "rank": 9,
       "name": "Rob Walton & family",
       "net_worth": 146181798000,
       "country": "United States",
       "company": "Walmart"
+    },
+    {
+      "id": "amancio-ortega",
+      "rank": 10,
+      "name": "Amancio Ortega",
+      "net_worth": 145849932000,
+      "country": "Spain",
+      "company": "Zara"
     }
   ]
 }
