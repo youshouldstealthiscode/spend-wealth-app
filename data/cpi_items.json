@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T22:28:07.288Z",
+  "last_updated": "2027-01-01T13:24:04.496Z",
   "source": "BLS Average Retail Prices (official, U.S. city average) + curated estimates",
   "source_url": "https://www.bls.gov/cpi/factsheets/average-prices.htm",
   "freshness": "live BLS | curated",
@@ -44,10 +44,22 @@
       "imported_beer_12pk"
     ],
     "review_due_stale_sources": [
+      "property_tax_annual",
+      "health_insurance_monthly",
+      "childrens_vaccines_year",
+      "prescription_monthly_senior",
+      "assisted_living_monthly",
+      "nursing_home_monthly",
       "fund_us_schools_1yr",
+      "end_homeless_us_1yr",
+      "clean_pacific_garbage",
       "affordable_housing_us_gap",
       "pay_off_all_medical_debt_us",
-      "plant_trillion_trees"
+      "fund_nasa_10yr",
+      "end_poverty_us_1yr",
+      "plant_trillion_trees",
+      "vaccinate_all_children_globally",
+      "clean_water_everyone_globally"
     ],
     "source_breakdown": {
       "bls_latest": 25,
