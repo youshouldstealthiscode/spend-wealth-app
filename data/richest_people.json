@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T13:24:04.765Z",
+  "last_updated": "2027-01-01T22:31:48.712Z",
   "source": "Forbes Real-Time Billionaires (official API)",
   "source_url": "https://www.forbes.com/real-time-billionaires/",
   "stale": false,
@@ -69,20 +69,20 @@
       "company": "Walmart"
     },
     {
-      "id": "amancio-ortega",
-      "rank": 9,
-      "name": "Amancio Ortega",
-      "net_worth": 145658537000,
-      "country": "Spain",
-      "company": "Zara"
-    },
-    {
       "id": "steve-ballmer",
-      "rank": 10,
+      "rank": 9,
       "name": "Steve Ballmer",
       "net_worth": 145360596000,
       "country": "United States",
       "company": "Microsoft"
+    },
+    {
+      "id": "amancio-ortega",
+      "rank": 10,
+      "name": "Amancio Ortega",
+      "net_worth": 145087800000,
+      "country": "Spain",
+      "company": "Zara"
     }
   ]
 }
